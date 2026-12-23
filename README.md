@@ -1,7 +1,8 @@
-<h1 align="center">Hi, I'm Sumit 👋</h1>
-<p align="center">
-  <b>Backend developer · Open-source contributor @ Meshery (CNCF) · Final-year CS @ IIITM Gwalior</b><br/>
-  I build APIs that don't 500 (mostly), break things on purpose, and write the tests afterwards.
+<h1 align="center">Hello there, Sumit Here</h1>
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sumit109954&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
+  <img height="165" src="https://leetcard.jacoblin.cool/sahu_SuMiT?theme=dark&font=Inter&ext=contest" alt="LeetCode stats"/>
 </p>
 
 <p align="center">
@@ -11,20 +12,22 @@
   <a href="mailto:sumitsahu1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
+<p align="center">
+  <b>Backend developer, OSS at Meshery (CNCF incubating project), Final-year CS student at Indian Institute of Information Technology, Gwalior</b><br/>
+</p>
+
+### What I have done
+
+- Contributing to **[Meshery](https://github.com/meshery/meshery)**, the cloud native manager by Layer5. I reported a Service–Deployment relationship patching bug ([#23971](https://github.com/meshery/meshery/issues/23971)) and merged a table-driven Go regression test into the policy engine ([#24549](https://github.com/meshery/meshery/pull/24549)).
+- Attended **Amazon ML Summer School '26** (recommendation systems, causal inference, supervised learning).
+- Researching collaborative filtering: **e-NHSM**, a user-similarity model that beats SOTA baselines across 7 benchmark datasets (paper under review).
+- Previously a **Software Developer Intern @ Morgan Soft**, building REST APIs, PostgreSQL full-text search and production workflows for a jobs platform.
+- **LeetCode Knight** (peak 1973, top 3%) · 700+ DSA problems solved.
+- Looking for a **6-month SDE / backend internship from January 2027**.
+
 ---
 
-### 🚀 What I'm up to
-
-- 🌐 Contributing to **[Meshery](https://github.com/meshery/meshery)**, the cloud native manager by Layer5. I reported a Service–Deployment relationship patching bug ([#23971](https://github.com/meshery/meshery/issues/23971)) and merged a table-driven Go regression test into the policy engine ([#24549](https://github.com/meshery/meshery/pull/24549)).
-- 🎓 Attended **Amazon ML Summer School '26** (recommendation systems, causal inference, supervised learning).
-- 🔬 Researching collaborative filtering: **e-NHSM**, a user-similarity model that beats SOTA baselines across 7 benchmark datasets (paper under review).
-- 💼 Previously a **Software Developer Intern @ Morgan Soft**, building REST APIs, PostgreSQL full-text search and production workflows for a jobs platform.
-- 🏆 **LeetCode Knight** (peak 1973, top 3%) · 700+ DSA problems solved.
-- 🔭 Looking for a **6-month SDE / backend internship from January 2027**.
-
----
-
-### 🛠️ Tech I work with
+### What I know
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,java,cpp,go,python,nodejs,express,react,postgres,mongodb,firebase,kafka,docker,aws,nginx,linux,git&perline=9" alt="Tech stack"/>
@@ -54,11 +57,4 @@
 
 ---
 
-### 📊 Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sumit109954&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="165" src="https://leetcard.jacoblin.cool/sahu_SuMiT?theme=dark&font=Inter&ext=contest" alt="LeetCode stats"/>
-</p>
-
-<p align="center"><i>Always happy to talk backend, open source or a good DSA problem. Say hi!</i></p>
